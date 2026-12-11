@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StyleMate Indonesia — Try Indonesian fashion on yourself, before you buy</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="hero">
+  <h1>StyleMate <span>Indonesia</span></h1>
+  <p class="tagline">Try batik, kebaya &amp; lurik on yourself — before you buy. One photo, one tap, no more guessing sizes and patterns.</p>
+  <p class="sub">Online fashion shopping in Indonesia is guesswork: shoppers can't tell how a piece will look on them, and brands absorb the cost of returns. StyleMate puts a virtual fitting room on the product page, powered by the Clothsy AI try-on API.</p>
+</header>
+
+<main>
+  <section class="steps">
+    <div class="step" id="step-photo">
+      <h2>1 · Your photo</h2>
+      <p>Upload a clear, full-length photo of yourself facing the camera. Only photos of adults, with consent.</p>
+      <label class="upload-box" for="photo-input">
+        <span id="photo-preview-text">📷 Choose a photo…</span>
+        <img id="photo-preview" alt="" hidden>
+      </label>
+      <input type="file" id="photo-input" accept="image/jpeg,image/png" hidden>
+      <label class="consent">
+        <input type="checkbox" id="consent">
+        <span>I am an adult and I agree to this photo being processed for a virtual try-on.</span>
+      </label>
+    </div>
+
+    <div class="step" id="step-garment">
+      <h2>2 · Pick a garment</h2>
+      <p>Indonesian pieces from our launch collection. Tap one to select it.</p>
+      <div class="garment-grid" id="garment-grid"></div>
+    </div>
+
+    <div class="step" id="step-try">
+      <h2>3 · Try it on</h2>
+      <button id="tryon-btn" disabled>Try it on</button>
+      <p id="status" class="status"></p>
+      <div id="progress" class="progress" hidden><div class="bar"></div></div>
+    </div>
+  </section>
+
+  <section class="result" id="result" hidden>
+    <h2>Your try-on <span class="ai-label">AI-generated try-on</span></h2>
+    <div class="compare">
+      <figure>
+        <img id="result-before" alt="Your original photo">
+        <figcaption>Before — your photo</figcaption>
+      </figure>
+      <figure>
+        <img id="result-after" alt="Virtual try-on result">
+        <figcaption>After — wearing <span id="result-garment-name"></span></figcaption>
+      </figure>
+    </div>
+    <p class="result-meta" id="result-meta"></p>
+    <a id="download-btn" class="btn" download="stylemate-tryon.jpg">⬇ Download result</a>
+  </section>
+
+  <section class="history" id="history" hidden>
+    <h2>Your session</h2>
+    <div class="history-grid" id="history-grid"></div>
+  </section>
+
+  <section class="about">
+    <h2>Why StyleMate?</h2>
+    <ul>
+      <li><strong>For shoppers:</strong> see batik and kebaya on your own body before ordering — fewer wrong buys, fewer returns.</li>
+      <li><strong>For local brands &amp; UMKM:</strong> a fitting room without a physical store. Upload a garment photo and every shopper can try it on.</li>
+      <li><strong>For Indonesia:</strong> heritage textiles deserve better than a flat product photo. Try-on shows how the pattern falls on a real body.</li>
+    </ul>
+    <p class="fineprint">Photos are sent to the Clothsy AI virtual try-on service to generate the result. Your photo is processed only with your consent, and results are AI-generated images. One try-on uses 1 Clothsy credit.</p>
+  </section>
+</main>
+
+<footer>
+  <p>StyleMate Indonesia · Built for HackTheFashion Global'26 · Virtual Try-On Innovation track · Powered by the Clothsy AI try-on API.</p>
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>
